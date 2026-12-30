@@ -1,6 +1,6 @@
 # Hi, I'm Prasad Padekar 👋
 
-🎓 Final-year BSc Computer Science students
+🎓 Final-year BSc Computer Science student
 💻 Aspiring IT Professional
 🌱 Currently learning Power BI, Advance Excel, Python Pandas, Data Visualization, Statistics 
 🚀 Interested in building projects and learning new technologies
